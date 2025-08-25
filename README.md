@@ -42,4 +42,4 @@
 [![Website Portfolio](https://img.shields.io/badge/🌐%20Website-Portfolio-black?style=for-the-badge)](https://garry-caber-portfolio.vercel.app/)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Silver-ware&layout=compact&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com?user=Silver-ware&theme=radical&hide_border=true)
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=Silver-ware&theme=radical&hide_border=false)](https://git.io/streak-stats)
