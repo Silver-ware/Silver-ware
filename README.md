@@ -3,7 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&width=900&lines=👋+Hi,+I'm+Garry+Caber+(BS+in+Information+Technology+-+Cum+Laude);Fullstack+Developer+%7C+Lifelong+Learner)](https://git.io/typing-svg)
 
 **Passionate about building Meaningful Applications | Always Growing and Adapting 🚀**  
-💻 Currently diving deep into **Vue.js, Django, MongoDB and Python**  
+💻 Currently diving deep into **NextJS, Supabase, and PostgresSQL**  
 🎯 Goal: Become a skilled **Full-Stack Developer**  
 🌱 Always learning, always curious
 
